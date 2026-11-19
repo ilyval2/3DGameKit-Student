@@ -384,20 +384,8 @@
       "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-<<<<<<< HEAD
       "dependencies": {}
     },
-<<<<<<< HEAD
-    "com.unity.modules.physicscore2d": {
-      "version": "1.0.0",
-      "depth": 0,
-      "source": "builtin",
-=======
->>>>>>> parent of 70ee8de (n/a)
-      "dependencies": {}
-    },
-=======
->>>>>>> cc1c31cb6dae40a38eee1cc2197842cecd8c40f9
     "com.unity.modules.screencapture": {
       "version": "1.0.0",
       "depth": 0,

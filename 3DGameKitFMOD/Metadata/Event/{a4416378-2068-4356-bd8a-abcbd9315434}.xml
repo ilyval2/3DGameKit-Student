@@ -67,11 +67,18 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 	<object class="EventAutomatableProperties" id="{0cf5ed76-4541-4698-8489-70b4a68ddcee}" />
 	<object class="MarkerTrack" id="{fa2c9458-7626-473d-80cb-27fe8dc6ae19}" />
 	<object class="GroupTrack" id="{94b2c149-67b6-4ede-aabb-f69b91d93d47}">
+		<relationship name="modules">
+			<destination>{c90addca-e812-4a56-8c21-e03b249c193a}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{46e79a6d-2037-42e8-9e31-fd8ebcd5ba7d}</destination>
 		</relationship>
 	</object>
-	<object class="Timeline" id="{4c930d20-151c-4688-85d0-c896f29ad0e6}" />
+	<object class="Timeline" id="{4c930d20-151c-4688-85d0-c896f29ad0e6}">
+		<relationship name="modules">
+			<destination>{c90addca-e812-4a56-8c21-e03b249c193a}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerMaster" id="{72e82d1b-3af5-4023-bcfc-d4492b2b26f5}">
 		<relationship name="effectChain">
 			<destination>{e18266eb-afcb-410f-906a-13fc789dff16}</destination>
@@ -89,7 +96,18 @@ Grenade explodes ~4 s after launch (SFX_Grenade_Explode).
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{a4a07871-d429-4af1-9680-4965fa08e6cb}" />
+	<object class="SingleSound" id="{c90addca-e812-4a56-8c21-e03b249c193a}">
+		<property name="length">
+			<value>0.62383884892086328</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{6bced9bb-2657-4212-8d1a-097c8e023479}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerGroup" id="{46e79a6d-2037-42e8-9e31-fd8ebcd5ba7d}">
+		<property name="volume">
+			<value>-14.5</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>

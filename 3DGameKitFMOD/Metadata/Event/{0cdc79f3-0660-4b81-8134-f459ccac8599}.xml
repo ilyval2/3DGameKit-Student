@@ -63,11 +63,18 @@
 	</object>
 	<object class="MarkerTrack" id="{38fe954d-50bd-46e9-88cb-863340ec7442}" />
 	<object class="GroupTrack" id="{45c306a3-9c11-4b6f-9287-bc090d157b8f}">
+		<relationship name="modules">
+			<destination>{432edebf-1c8b-4b8c-87d3-fac1ba5be9b9}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{945f57d9-9636-4c65-ae88-e2f6b8193bfc}</destination>
 		</relationship>
 	</object>
-	<object class="Timeline" id="{0d15ab23-de91-4e5b-a82f-cc557e9632b3}" />
+	<object class="Timeline" id="{0d15ab23-de91-4e5b-a82f-cc557e9632b3}">
+		<relationship name="modules">
+			<destination>{432edebf-1c8b-4b8c-87d3-fac1ba5be9b9}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerMaster" id="{996ab869-4e42-4701-8960-795190c9de83}">
 		<relationship name="effectChain">
 			<destination>{f36a92bf-96ae-478e-a0f2-4ad2bc3010f2}</destination>
@@ -85,7 +92,21 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{33cc7435-34f5-4c2e-a85f-af875fb136fb}" />
+	<object class="SingleSound" id="{432edebf-1c8b-4b8c-87d3-fac1ba5be9b9}">
+		<property name="length">
+			<value>0.8296041666666667</value>
+		</property>
+		<property name="looping">
+			<value>true</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{ed3a46ca-d195-4c25-8faf-b07289d417e7}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerGroup" id="{945f57d9-9636-4c65-ae88-e2f6b8193bfc}">
+		<property name="volume">
+			<value>0.5</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -101,6 +122,7 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{f36a92bf-96ae-478e-a0f2-4ad2bc3010f2}">
 		<relationship name="effects">
+			<destination>{6333bd68-7016-45ef-81ae-9fd388542818}</destination>
 			<destination>{14302a31-845f-4ad3-9d8e-c4903c3fa0d6}</destination>
 			<destination>{6981a050-ae35-44dc-8833-45c6c152f272}</destination>
 		</relationship>
@@ -113,6 +135,7 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{9d22fb0b-1f99-4f0f-b7d5-4535b7c7f98d}" />
+	<object class="PannerEffect" id="{6333bd68-7016-45ef-81ae-9fd388542818}" />
 	<object class="MixerBusFader" id="{14302a31-845f-4ad3-9d8e-c4903c3fa0d6}" />
 	<object class="SpatialiserEffect" id="{6981a050-ae35-44dc-8833-45c6c152f272}" />
 	<object class="MixerBusFader" id="{ef640622-3808-4297-8122-dcbc7fae6c91}" />

@@ -30,7 +30,7 @@ Grenadier east.
 			<value>Music_Level1</value>
 		</property>
 		<property name="outputFormat">
-			<value>0</value>
+			<value>1</value>
 		</property>
 		<relationship name="folder">
 			<destination>{4c729981-8188-44b0-8e84-af7e49c0fc10}</destination>
@@ -88,6 +88,10 @@ Grenadier east.
 	<object class="EventAutomatableProperties" id="{f904e6c4-229e-4d73-95b2-07c4641a7aab}" />
 	<object class="MarkerTrack" id="{e15cb2e4-5907-4fc6-96fa-09661ff12dfc}" />
 	<object class="GroupTrack" id="{bf599682-40a7-47ce-83d9-3ce7ba31b2fb}">
+		<relationship name="modules">
+			<destination>{9e35014e-8aff-44a4-a472-070b146eb243}</destination>
+			<destination>{cc662f48-e0ae-4c39-97b9-d953d968711c}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{66275dec-8c2e-4d7c-8d4e-5a67b77e806d}</destination>
 		</relationship>
@@ -98,6 +102,10 @@ Grenadier east.
 		</relationship>
 	</object>
 	<object class="ParameterProxy" id="{32fb3659-23fa-409a-a802-d1e6aa98cc9b}">
+		<relationship name="modules">
+			<destination>{9e35014e-8aff-44a4-a472-070b146eb243}</destination>
+			<destination>{cc662f48-e0ae-4c39-97b9-d953d968711c}</destination>
+		</relationship>
 		<relationship name="preset">
 			<destination>{f28110d4-b0d4-48c5-a7d9-2baa46bd3bcc}</destination>
 		</relationship>
@@ -124,6 +132,43 @@ Grenadier east.
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{5a3d5968-231d-43f9-be20-047b84763a5c}" />
+	<object class="SingleSound" id="{9e35014e-8aff-44a4-a472-070b146eb243}">
+		<property name="isCutoff">
+			<value>true</value>
+		</property>
+		<property name="length">
+			<value>2</value>
+		</property>
+		<property name="looping">
+			<value>true</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{e87cae14-a6b8-4538-ab1b-6a89b80b6c25}</destination>
+		</relationship>
+		<relationship name="audioFile">
+			<destination>{370a722c-3642-4f9e-86d0-5d50fd1b10f5}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{cc662f48-e0ae-4c39-97b9-d953d968711c}">
+		<property name="isCutoff">
+			<value>true</value>
+		</property>
+		<property name="start">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>4</value>
+		</property>
+		<property name="looping">
+			<value>true</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{dacfa0e2-6858-42ee-bc9e-ca8c4c75d3be}</destination>
+		</relationship>
+		<relationship name="audioFile">
+			<destination>{083f8fa8-f9dc-4938-aaa9-ed165c84092a}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerGroup" id="{66275dec-8c2e-4d7c-8d4e-5a67b77e806d}">
 		<property name="name">
 			<value>Audio 1</value>
@@ -159,6 +204,40 @@ Grenadier east.
 	</object>
 	<object class="MixerBusPanner" id="{5213ebcc-2a21-40f8-a226-878b3db8860e}" />
 	<object class="MixerBusFader" id="{042e823f-8607-42ed-a0dd-317e556e56f9}" />
+	<object class="ADSRModulator" id="{e87cae14-a6b8-4538-ab1b-6a89b80b6c25}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="attackTime">
+			<value>0</value>
+		</property>
+		<property name="releaseTime">
+			<value>2000</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="ADSRModulator" id="{dacfa0e2-6858-42ee-bc9e-ca8c4c75d3be}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="attackTime">
+			<value>0</value>
+		</property>
+		<property name="releaseTime">
+			<value>2000</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
 	<object class="MixerBusEffectChain" id="{41168553-bac2-41a5-bf0a-eb28c63fc894}">
 		<relationship name="effects">
 			<destination>{9747cff3-023c-4919-90fd-701664a8d16b}</destination>

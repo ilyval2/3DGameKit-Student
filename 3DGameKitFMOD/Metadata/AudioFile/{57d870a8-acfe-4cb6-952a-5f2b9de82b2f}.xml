@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{57d870a8-acfe-4cb6-952a-5f2b9de82b2f}">
 		<property name="assetPath">
-			<value>Emote_Chomper_Idle_Grunt_01.wav</value>
+			<value>C_Idle_Grunt_01.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{4c033b79-04e7-471b-848d-192a3996c58b}">
 		<property name="assetPath">
-			<value>SFX_Chomper_Footstep_Front_03.wav</value>
+			<value>C_Footstep_Front_03.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

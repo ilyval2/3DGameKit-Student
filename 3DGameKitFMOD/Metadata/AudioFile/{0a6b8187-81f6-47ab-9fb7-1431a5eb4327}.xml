@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{0a6b8187-81f6-47ab-9fb7-1431a5eb4327}">
 		<property name="assetPath">
-			<value>Emote_Chomper_Attack_03.wav</value>
+			<value>C_Emote_Attack_03.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

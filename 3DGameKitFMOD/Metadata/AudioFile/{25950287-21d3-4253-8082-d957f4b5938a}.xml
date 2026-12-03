@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{25950287-21d3-4253-8082-d957f4b5938a}">
 		<property name="assetPath">
-			<value>SFX_Ellen_Staff_Box_Hit_01.wav</value>
+			<value>E__Box_Hit_01.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>

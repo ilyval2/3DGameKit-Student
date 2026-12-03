@@ -101,9 +101,6 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{191319d8-67fa-40c3-8c8f-72fa6e015520}">
-		<property name="volume">
-			<value>-12.5</value>
-		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>

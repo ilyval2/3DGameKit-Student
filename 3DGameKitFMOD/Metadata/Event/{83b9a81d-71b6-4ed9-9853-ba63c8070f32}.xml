@@ -93,15 +93,11 @@
 	</object>
 	<object class="MixerBusPanner" id="{12efcc47-79de-4a24-928b-6f56c9bab105}" />
 	<object class="SingleSound" id="{55e26253-0dba-4137-ad12-29614a0a75d0}">
-		<property name="name" />
 		<relationship name="audioFile">
 			<destination>{cf463cee-ef70-4615-a331-32716142ffa6}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{22225b3b-0bc2-47e0-8208-14326ba349ab}">
-		<property name="volume">
-			<value>-13</value>
-		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>

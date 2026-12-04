@@ -70,11 +70,21 @@ thud, time it for the 3 s door or it will land late.
 	<object class="EventAutomatableProperties" id="{53945094-855c-4906-82e1-099c9c4bb269}" />
 	<object class="MarkerTrack" id="{fc9cc527-d232-40d4-8e40-4c333dfd69d7}" />
 	<object class="GroupTrack" id="{fd7691ea-5f6b-495c-971c-aca2a674e1ec}">
+		<relationship name="automationTracks">
+			<destination>{586413bf-c9b8-43ff-a72b-ab06954d5b61}</destination>
+		</relationship>
+		<relationship name="modules">
+			<destination>{fb59f28e-6ccf-4f9d-a74e-6fbc45a9466f}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{0b9f6b28-ecff-44bb-8508-c5cd9a932492}</destination>
 		</relationship>
 	</object>
-	<object class="Timeline" id="{5e98589f-88c1-4a98-b7b9-0c660ac4ef18}" />
+	<object class="Timeline" id="{5e98589f-88c1-4a98-b7b9-0c660ac4ef18}">
+		<relationship name="modules">
+			<destination>{fb59f28e-6ccf-4f9d-a74e-6fbc45a9466f}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerMaster" id="{990f37d9-af86-41e7-8c26-348b752a049c}">
 		<relationship name="effectChain">
 			<destination>{c82ac484-be08-400e-814c-a8bca7dfe252}</destination>
@@ -92,10 +102,26 @@ thud, time it for the 3 s door or it will land late.
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{b2d3762c-8756-467e-8c4c-803e4d44b28b}" />
+	<object class="AutomationTrack" id="{586413bf-c9b8-43ff-a72b-ab06954d5b61}">
+		<relationship name="automator">
+			<destination>{08a57509-9bda-4683-891d-c74a27749b48}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{fb59f28e-6ccf-4f9d-a74e-6fbc45a9466f}">
+		<property name="length">
+			<value>14.014778325123153</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{4c1808b2-8703-4338-bdd8-b9bf24956190}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerGroup" id="{0b9f6b28-ecff-44bb-8508-c5cd9a932492}">
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
+		<relationship name="automators">
+			<destination>{08a57509-9bda-4683-891d-c74a27749b48}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{01ed67fe-da49-467a-8665-4bfd22e2f273}</destination>
 		</relationship>
@@ -114,6 +140,14 @@ thud, time it for the 3 s door or it will land late.
 	</object>
 	<object class="MixerBusPanner" id="{597078f6-6268-4e7f-8cf3-ceda90cfe44e}" />
 	<object class="MixerBusFader" id="{760b5056-e5e7-4108-9d67-6511a255f163}" />
+	<object class="Automator" id="{08a57509-9bda-4683-891d-c74a27749b48}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>volume</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{6cb3083f-9cfe-4d91-9926-4c3b494f9104}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusEffectChain" id="{01ed67fe-da49-467a-8665-4bfd22e2f273}">
 		<relationship name="effects">
 			<destination>{08dc54b0-e571-47e2-be9f-1238e51e0d0d}</destination>
@@ -126,5 +160,30 @@ thud, time it for the 3 s door or it will land late.
 			<value>4</value>
 		</property>
 	</object>
+	<object class="AutomationCurve" id="{6cb3083f-9cfe-4d91-9926-4c3b494f9104}">
+		<relationship name="parameter">
+			<destination>{5e98589f-88c1-4a98-b7b9-0c660ac4ef18}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{be0854ef-9407-400d-bc81-af68f948ae8a}</destination>
+			<destination>{b16e48af-20ba-4244-abca-af5093c2f7f3}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusFader" id="{08dc54b0-e571-47e2-be9f-1238e51e0d0d}" />
+	<object class="AutomationPoint" id="{be0854ef-9407-400d-bc81-af68f948ae8a}">
+		<property name="position">
+			<value>8.3153935860058308</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{b16e48af-20ba-4244-abca-af5093c2f7f3}">
+		<property name="position">
+			<value>7.7910398445092319</value>
+		</property>
+		<property name="value">
+			<value>4</value>
+		</property>
+	</object>
 </objects>

@@ -32,6 +32,9 @@
 		<relationship name="timeline">
 			<destination>{a6240e58-9d8d-49ad-a3cf-b072912301da}</destination>
 		</relationship>
+		<relationship name="banks">
+			<destination>{209d84ca-61fa-4614-b0ad-7e5ea7178eee}</destination>
+		</relationship>
 	</object>
 	<object class="EventMixer" id="{dee7f441-6989-4eec-b9ab-7675a543d8f7}">
 		<relationship name="masterBus">
@@ -58,7 +61,7 @@
 	<object class="MarkerTrack" id="{dd302de2-6bdd-40f6-9232-706f77213ce3}" />
 	<object class="GroupTrack" id="{39e6d250-32e3-4e34-bdb6-c4416346a0ba}">
 		<relationship name="modules">
-			<destination>{978382a7-6d69-41aa-be5b-23cd370b7a24}</destination>
+			<destination>{08aed69e-f1a5-4a49-923d-6dd5a63eb246}</destination>
 		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{57bdaea9-801e-4f66-bce7-f7afa4b88f9f}</destination>
@@ -71,7 +74,10 @@
 	</object>
 	<object class="Timeline" id="{a6240e58-9d8d-49ad-a3cf-b072912301da}">
 		<relationship name="modules">
-			<destination>{978382a7-6d69-41aa-be5b-23cd370b7a24}</destination>
+			<destination>{08aed69e-f1a5-4a49-923d-6dd5a63eb246}</destination>
+		</relationship>
+		<relationship name="markers">
+			<destination>{9bfa6318-5f2c-4a82-847a-96182ebba182}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{8738c9c3-f172-46d2-a33a-6b2890c08bb9}">
@@ -91,12 +97,18 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{c737b351-7015-4f94-9ac0-fcc148a44365}" />
-	<object class="SingleSound" id="{978382a7-6d69-41aa-be5b-23cd370b7a24}">
+	<object class="SingleSound" id="{08aed69e-f1a5-4a49-923d-6dd5a63eb246}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="length">
-			<value>2</value>
+			<value>120</value>
+		</property>
+		<property name="looping">
+			<value>true</value>
 		</property>
 		<relationship name="audioFile">
-			<destination>{0ba0d2e9-c343-442e-8372-42b9dfceedee}</destination>
+			<destination>{cc283c96-053a-40bc-8362-270e6a67f765}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{57bdaea9-801e-4f66-bce7-f7afa4b88f9f}">
@@ -125,6 +137,20 @@
 		</relationship>
 		<relationship name="output">
 			<destination>{8738c9c3-f172-46d2-a33a-6b2890c08bb9}</destination>
+		</relationship>
+	</object>
+	<object class="LoopRegion" id="{9bfa6318-5f2c-4a82-847a-96182ebba182}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="length">
+			<value>120</value>
+		</property>
+		<relationship name="timeline">
+			<destination>{a6240e58-9d8d-49ad-a3cf-b072912301da}</destination>
+		</relationship>
+		<relationship name="markerTrack">
+			<destination>{dd302de2-6bdd-40f6-9232-706f77213ce3}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{856b74f0-21e5-4f4a-97fb-3987c2297998}">

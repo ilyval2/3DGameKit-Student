@@ -63,11 +63,17 @@
 	</object>
 	<object class="MarkerTrack" id="{4c9223cd-9123-4add-9c5a-f062e79a4796}" />
 	<object class="GroupTrack" id="{854fb2ea-4562-4a90-ad1a-17c14ef5da0d}">
+		<relationship name="modules">
+			<destination>{eb0acac7-7774-4ff0-af2b-f552c8941624}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{25830752-5a10-4aa4-bd02-d43e0b0985fd}</destination>
 		</relationship>
 	</object>
 	<object class="Timeline" id="{2f882bbf-cf56-4b4a-acc4-d6820132e99f}">
+		<relationship name="modules">
+			<destination>{eb0acac7-7774-4ff0-af2b-f552c8941624}</destination>
+		</relationship>
 		<relationship name="markers">
 			<destination>{75d4854a-1d93-4701-b686-c8b1b1c4efa2}</destination>
 		</relationship>
@@ -89,7 +95,24 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{018b9b1d-04bc-41fc-b3de-6a3d7017785e}" />
+	<object class="SingleSound" id="{eb0acac7-7774-4ff0-af2b-f552c8941624}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
+		<property name="length">
+			<value>14.10047619047619</value>
+		</property>
+		<property name="looping">
+			<value>true</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{bb1f3880-9fb1-4976-b51e-a423a61c8f4c}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerGroup" id="{25830752-5a10-4aa4-bd02-d43e0b0985fd}">
+		<property name="volume">
+			<value>10</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -108,7 +131,7 @@
 			<value>0</value>
 		</property>
 		<property name="length">
-			<value>0.6333333333333333</value>
+			<value>14.10047619047619</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{2f882bbf-cf56-4b4a-acc4-d6820132e99f}</destination>

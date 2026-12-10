@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{0cf555ae-ce2b-4c01-aee2-9e5a534aa524}">
+		<property name="name">
+			<value>music</value>
+		</property>
+		<relationship name="folder">
+			<destination>{0a2f331c-a197-47dc-a0bd-d08494b80025}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{3b95a8d1-9871-4257-bf18-7e2feab86f7b}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{3b95a8d1-9871-4257-bf18-7e2feab86f7b}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>3</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>area1</value>
+			<value>dur1</value>
+			<value>area2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

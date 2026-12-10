@@ -16,6 +16,7 @@ namespace Gamekit3D.GameCommands
         Spawn,
         Destroy,
         Start,
-        Stop
+        Stop,
+        Increment
     }
 }

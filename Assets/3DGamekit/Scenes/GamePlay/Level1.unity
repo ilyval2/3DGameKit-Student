@@ -26689,6 +26689,7 @@ GameObject:
   - component: {fileID: 64837133}
   - component: {fileID: 64837132}
   - component: {fileID: 64837131}
+  - component: {fileID: 64837134}
   m_Layer: 0
   m_Name: SwitchCounter
   m_TagString: Untagged
@@ -26763,6 +26764,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67e67574f8bdc4de4a45a7c3adc22797, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &64837134
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 64837129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b614b2305f034e75a829efe591eb1b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Gamekit3D.GameCommands.SendGameCommand
+  interactionType: 9
+  interactiveObject: {fileID: 99906112}
+  oneShot: 1
+  coolDown: 1
+  onSendAudio: {fileID: 0}
+  audioDelay: 0
 --- !u!1001 &64839529
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -32897,7 +32916,7 @@ GameObject:
   - component: {fileID: 68992476}
   - component: {fileID: 68992475}
   m_Layer: 12
-  m_Name: dur1
+  m_Name: door1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -44049,6 +44068,54 @@ MonoBehaviour:
       enabled: 1
       setTunesValue: 0
       tunesValue: 
+  - changes:
+    - area: {fileID: 1217279434}
+      setEnabled: 0
+      enabled: 0
+      setTunesValue: 1
+      tunesValue: door2
+  - changes:
+    - area: {fileID: 1217279434}
+      setEnabled: 0
+      enabled: 0
+      setTunesValue: 1
+      tunesValue: door3
+    - area: {fileID: 1826585622}
+      setEnabled: 1
+      enabled: 1
+      setTunesValue: 0
+      tunesValue: 
+  - changes:
+    - area: {fileID: 272836167}
+      setEnabled: 1
+      enabled: 1
+      setTunesValue: 0
+      tunesValue: 
+    - area: {fileID: 943773291}
+      setEnabled: 1
+      enabled: 0
+      setTunesValue: 0
+      tunesValue: 
+    - area: {fileID: 1217279434}
+      setEnabled: 1
+      enabled: 0
+      setTunesValue: 0
+      tunesValue: 
+    - area: {fileID: 68992475}
+      setEnabled: 1
+      enabled: 0
+      setTunesValue: 0
+      tunesValue: 
+    - area: {fileID: 111753213}
+      setEnabled: 1
+      enabled: 0
+      setTunesValue: 0
+      tunesValue: 
+    - area: {fileID: 1826585622}
+      setEnabled: 1
+      enabled: 0
+      setTunesValue: 0
+      tunesValue: 
 --- !u!4 &99906110
 Transform:
   m_ObjectHideFlags: 0
@@ -44066,6 +44133,8 @@ Transform:
   - {fileID: 68992477}
   - {fileID: 111753215}
   - {fileID: 1217279436}
+  - {fileID: 1826585624}
+  - {fileID: 272836169}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &99906111
@@ -54170,7 +54239,7 @@ GameObject:
   - component: {fileID: 111753214}
   - component: {fileID: 111753213}
   m_Layer: 12
-  m_Name: dur1
+  m_Name: door1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -143294,6 +143363,74 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 272748536}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &272836166
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 272836169}
+  - component: {fileID: 272836168}
+  - component: {fileID: 272836167}
+  m_Layer: 12
+  m_Name: bossded
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &272836167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 272836166}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea9b1b4175484e44d98499434aba310c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  masterTunes: {fileID: 99906109}
+  priority: 5
+--- !u!65 &272836168
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 272836166}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &272836169
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 272836166}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -47.2, y: 22.2, z: 8.7}
+  m_LocalScale: {x: 259.41437, y: 178.44629, z: 231.70184}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 99906110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &272949511
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -299201,6 +299338,7 @@ GameObject:
   - component: {fileID: 599470905}
   - component: {fileID: 599470904}
   - component: {fileID: 599470910}
+  - component: {fileID: 599470911}
   m_Layer: 16
   m_Name: PressurePad2
   m_TagString: Untagged
@@ -299648,6 +299786,27 @@ MonoBehaviour:
       Data3: 169752967
       Data4: 2143404628
     Path: event:/SFX/Interactables/PressurePad/SFX_PressurePad_Idle_Loop
+--- !u!114 &599470911
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 599470902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e188162c08864fc4bfe48b8b1ba4c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Gamekit3D.GameCommands.SendOnTriggerEnter
+  interactionType: 9
+  interactiveObject: {fileID: 99906112}
+  oneShot: 1
+  coolDown: 1
+  onSendAudio: {fileID: 0}
+  audioDelay: 0
+  layers:
+    serializedVersion: 2
+    m_Bits: 512
 --- !u!1001 &599531844
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -602700,8 +602859,8 @@ Transform:
   m_GameObject: {fileID: 1217279433}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -97.9, y: 17.7, z: -41.3}
-  m_LocalScale: {x: 134.81575, y: 71.1778, z: 156.35112}
+  m_LocalPosition: {x: -121.6, y: 17.7, z: -41.3}
+  m_LocalScale: {x: 181.0912, y: 71.1778, z: 156.35112}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 99906110}
@@ -651952,6 +652111,7 @@ GameObject:
   - component: {fileID: 1330726202}
   - component: {fileID: 1330726201}
   - component: {fileID: 1330726207}
+  - component: {fileID: 1330726208}
   m_Layer: 16
   m_Name: Switch
   m_TagString: Untagged
@@ -652227,6 +652387,27 @@ MonoBehaviour:
       Data3: 1780334002
       Data4: 1989216429
     Path: event:/SFX/Interactables/Switch/SFX_Switch_Activate
+--- !u!114 &1330726208
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1330726199}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e188162c08864fc4bfe48b8b1ba4c5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Gamekit3D.GameCommands.SendOnTriggerEnter
+  interactionType: 9
+  interactiveObject: {fileID: 99906112}
+  oneShot: 1
+  coolDown: 1
+  onSendAudio: {fileID: 0}
+  audioDelay: 0
+  layers:
+    serializedVersion: 2
+    m_Bits: 512
 --- !u!1001 &1330763620
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -865241,6 +865422,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 114578858838445908, guid: 71a1be879433fcb46b1fb72b19e392ef,
         type: 3}
+      propertyPath: masterTunes
+      value: 
+      objectReference: {fileID: 99906109}
+    - target: {fileID: 114578858838445908, guid: 71a1be879433fcb46b1fb72b19e392ef,
+        type: 3}
       propertyPath: playerScanner.detectionRadius
       value: 40
       objectReference: {fileID: 0}
@@ -906477,6 +906663,74 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1826584174}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1826585621
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1826585624}
+  - component: {fileID: 1826585623}
+  - component: {fileID: 1826585622}
+  m_Layer: 12
+  m_Name: boss
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1826585622
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1826585621}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea9b1b4175484e44d98499434aba310c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  masterTunes: {fileID: 99906109}
+  priority: 4
+--- !u!135 &1826585623
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1826585621}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &1826585624
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1826585621}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -128.3, y: 22.2, z: -43.1}
+  m_LocalScale: {x: 76.50821, y: 76.50822, z: 76.508224}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 99906110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1826702402
 PrefabInstance:
   m_ObjectHideFlags: 0

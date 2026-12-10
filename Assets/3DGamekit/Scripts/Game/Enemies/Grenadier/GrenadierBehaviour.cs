@@ -16,6 +16,8 @@ namespace Gamekit3D
             ORIENTED_FACE
         }
 
+        [SerializeField] soundtrack masterTunes;
+
         public static readonly int hashInPursuitParam = Animator.StringToHash("InPursuit");
         public static readonly int hashSpeedParam = Animator.StringToHash("Speed");
         public static readonly int hashTurnAngleParam = Animator.StringToHash("Angle");
@@ -151,6 +153,8 @@ namespace Gamekit3D
         {
             CombatTracker.Unregister(this);
             MusicState.SetBossDefeated(bossDefeatedMusicTime);
+
+            masterTunes.increment();
 
             deathAudioPlayer.PlayRandomClip();
             m_EnemyController.animator.SetTrigger(hashDeathParam);

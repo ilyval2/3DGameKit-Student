@@ -60,7 +60,7 @@ public class soundtrack : MonoBehaviour
         if (dominantTunes == null) print("u dumi");
         //print(dominantTunes.getTunesValue());
         //musicInstance.setParameterByName("music", 2);
-        if (musicInstance.isValid()) musicInstance.setParameterByNameWithLabel("music", dominantTunes.getTunesValue());
+        else if (musicInstance.isValid()) musicInstance.setParameterByNameWithLabel("music", dominantTunes.getTunesValue());
         else print("aaaa");
     }
 

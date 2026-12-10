@@ -2,10 +2,10 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="ParameterPreset" id="{bb5b7a6b-a2f3-46ec-bf70-11b2b255aae7}">
 		<property name="name">
-			<value>dur 1 transition</value>
+			<value>door 1 transition</value>
 		</property>
 		<relationship name="folder">
-			<destination>{0a2f331c-a197-47dc-a0bd-d08494b80025}</destination>
+			<destination>{69842fc4-8117-40c6-a1b4-2d2a5fdb7d98}</destination>
 		</relationship>
 		<relationship name="parameter">
 			<destination>{eaa935d5-8ef2-4642-8b7a-06a9a7486df5}</destination>

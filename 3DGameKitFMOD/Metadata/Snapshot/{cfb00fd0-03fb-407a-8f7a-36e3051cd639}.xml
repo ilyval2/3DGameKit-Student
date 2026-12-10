@@ -22,9 +22,67 @@
 		<relationship name="snapshotMasterTrack">
 			<destination>{e20b59c5-eace-4f83-bd7a-16157834dccc}</destination>
 		</relationship>
+		<relationship name="snapshotProperties">
+			<destination>{b4b7a5c6-c93b-410c-854a-1ac71ac708a9}</destination>
+			<destination>{8e6e5339-dd73-4ec1-aa2d-af96951d65c1}</destination>
+			<destination>{eb51b432-0ae9-4922-ac2d-380e9debdd5f}</destination>
+			<destination>{0f47f2d9-860b-4581-972a-aade10304ec5}</destination>
+		</relationship>
+		<relationship name="snapshotTracks">
+			<destination>{8cc6eab4-69b5-4f4f-9b4d-788a863827fb}</destination>
+		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{044c6792-24cc-4de7-a29e-83f62d543ba2}" />
 	<object class="MarkerTrack" id="{bbf491da-f2dd-461a-87cf-785507b426ce}" />
 	<object class="Timeline" id="{df6f4aed-d3b9-429b-8563-0a4c613e8c31}" />
 	<object class="SnapshotMasterTrack" id="{e20b59c5-eace-4f83-bd7a-16157834dccc}" />
+	<object class="SnapshotProperty" id="{b4b7a5c6-c93b-410c-854a-1ac71ac708a9}">
+		<property name="propertyName">
+			<value>volume</value>
+		</property>
+		<property name="value">
+			<value>-6</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{9383a859-36bb-434a-ae77-972462ff3282}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{8e6e5339-dd73-4ec1-aa2d-af96951d65c1}">
+		<property name="propertyName">
+			<value>gainA</value>
+		</property>
+		<property name="value">
+			<value>-12</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{556af43a-f1b2-46df-8419-56474df89c2a}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{eb51b432-0ae9-4922-ac2d-380e9debdd5f}">
+		<property name="propertyName">
+			<value>frequencyA</value>
+		</property>
+		<property name="value">
+			<value>800</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{556af43a-f1b2-46df-8419-56474df89c2a}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{0f47f2d9-860b-4581-972a-aade10304ec5}">
+		<property name="propertyName">
+			<value>qualityA</value>
+		</property>
+		<property name="value">
+			<value>0.707000017</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{556af43a-f1b2-46df-8419-56474df89c2a}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotTrack" id="{8cc6eab4-69b5-4f4f-9b4d-788a863827fb}">
+		<relationship name="mixerStrip">
+			<destination>{9383a859-36bb-434a-ae77-972462ff3282}</destination>
+		</relationship>
+	</object>
 </objects>

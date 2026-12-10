@@ -5,7 +5,7 @@
 			<value>music</value>
 		</property>
 		<relationship name="folder">
-			<destination>{0a2f331c-a197-47dc-a0bd-d08494b80025}</destination>
+			<destination>{69842fc4-8117-40c6-a1b4-2d2a5fdb7d98}</destination>
 		</relationship>
 		<relationship name="parameter">
 			<destination>{3b95a8d1-9871-4257-bf18-7e2feab86f7b}</destination>
@@ -16,12 +16,16 @@
 			<value>2</value>
 		</property>
 		<property name="maximum">
-			<value>3</value>
+			<value>7</value>
 		</property>
 		<property name="enumerationLabels">
 			<value>area1</value>
-			<value>dur1</value>
+			<value>door1</value>
 			<value>area2</value>
+			<value>door2</value>
+			<value>door3</value>
+			<value>boss</value>
+			<value>bossded</value>
 		</property>
 		<property name="initialValue">
 			<value>0</value>
